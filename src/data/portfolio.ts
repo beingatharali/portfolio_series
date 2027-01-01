@@ -1,64 +1,79 @@
 /**
- * Central portfolio data — generated from Sushmita's resume (Sushmita_dasari.pdf).
- * Every fact on the site comes from this file. Update it here and the whole site follows.
- * Nothing here should be added unless it appears on the resume.
+ * Central portfolio data for AThar Ali, based on his LinkedIn profile
+ * (linkedin.com/in/beingatharali). Every fact on the site comes from this file.
+ * Forked from Sushmitadasari/Portfolio_series — original design by Sushmita Dasari.
  */
 
 export type Palette = { from: string; via: string; to: string; accent: string };
 
 export const profile = {
-  fullName: 'Dasari Venkata Ratna Sri Sushmita',
-  displayName: 'Sushmita Dasari',
-  firstName: 'SUSHMITA',
+  fullName: 'AThar Ali',
+  displayName: 'AThar Ali',
+  firstName: 'ATHAR',
   seriesTag: 'THE SERIES',
   /** Fictional studio card shown at the very start of the opening sequence. */
-  originalLabel: 'A DASARI ORIGINAL',
-  role: 'Full-Stack Developer',
-  tagline: ['Full-Stack Developer', 'AI / ML', 'Java'],
+  originalLabel: 'AN ATHAR ALI ORIGINAL',
+  role: 'Software Engineer',
+  tagline: ['Software Engineer', 'Automotive HMI Validation', 'Embedded Software Testing'],
   intro:
-    'A B.Tech Artificial Intelligence & Machine Learning student (CGPA 9.10) and full-stack developer building AI-powered platforms, payment systems and multi-tenant SaaS with Java, Python, React, Node.js and Docker.',
-  location: 'Surampalem, Andhra Pradesh',
-  email: 'sushmitadasari17@gmail.com',
+    'Automotive HMI validation and embedded software testing engineer at Embitel Technologies, working on Audi HMI and cluster systems — test strategy, planning and execution, CANoe/CAPL simulation, ODIS, EsoTrace/Simui, log analysis and defect validation in ASPICE-aligned processes. Interested in AI tools and automation to improve testing productivity, and learning Python in public.',
+  location: 'Bengaluru, Karnataka, India',
+  // TODO: add AThar's public email here when he shares one.
+  email: '',
   links: {
-    linkedin: 'https://www.linkedin.com/in/sushmita-dasari-227a40284/',
-    github: 'https://github.com/Sushmitadasari',
+    linkedin: 'https://www.linkedin.com/in/beingatharali',
+    github: 'https://github.com/beingatharali',
   },
-  resumePdf: '/assets/Sushmita_Dasari_Resume.pdf',
+  // TODO: point this at AThar's resume PDF once it is uploaded to public/assets/.
+  resumePdf: '',
   portrait: {
+    // TODO: replace public/assets/portrait-*.webp with AThar's photo (binary upload).
     src: '/assets/portrait-720.webp',
     srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
-    alt: 'Portrait of Sushmita Dasari',
+    alt: 'Portrait of AThar Ali',
   },
-  interests: ['System Design', 'Cloud Computing (AWS)', 'Machine Learning'],
+  interests: ['AI & Automation', 'Python', 'Quality Engineering'],
 };
 
 export const education = [
   {
-    school: 'Aditya Engineering College',
-    place: 'Surampalem',
-    degree: 'Bachelor of Technology — Artificial Intelligence and Machine Learning',
-    period: 'October 2023 – Present',
-    score: 'CGPA 9.10',
-  },
-  {
-    school: 'Sri Chaitanya Junior College',
-    place: 'Kakinada',
-    degree: 'BIEAP — MPC',
-    period: 'June 2021 – May 2023',
-    score: 'Score 925/1000',
+    school: 'Visvesvaraya Technological University',
+    place: 'Karnataka',
+    degree: 'Bachelor of Engineering — Mechanical Engineering',
+    period: '2012 – 2016',
+    score: '',
   },
 ];
 
 export const experience = [
   {
-    company: 'Technical Hub Pvt Ltd',
-    role: 'Trainee',
-    place: 'Surampalem, AP',
-    period: 'May 2025 – June 2026',
+    company: 'Embitel Technologies',
+    role: 'Software Engineer for AUDI_HMI',
+    place: 'Bengaluru, Karnataka, India · Hybrid',
+    period: 'September 2025 – Present',
     points: [
-      'Completed one year of intensive Full-Stack Development (FSD) training covering frontend, backend, database integration, and deployment workflows.',
-      'Developed responsive and functional web applications by implementing user interfaces, server-side logic, and database connectivity.',
-      'Deployed and managed web applications while applying version control, debugging, and end-to-end development practices.',
+      'Automotive HMI validation for Audi HMI and cluster systems — test strategy, planning and execution.',
+      'CANoe/CAPL simulation, ODIS diagnostics, EsoTrace/Simui trace and log analysis, and defect validation.',
+      'ASPICE-aligned processes, collaborating with development, requirements and QA teams.',
+    ],
+  },
+  {
+    company: 'APAGCoSyst Electronic Control Systems',
+    role: 'Associate Software Engineer',
+    place: 'Bengaluru, Karnataka, India · On-site',
+    period: 'July 2023 – September 2025',
+    points: [
+      'Embedded software testing for automotive electronic control systems.',
+      'System testing, black box testing, test execution and test requirements work.',
+    ],
+  },
+  {
+    company: 'Embitel Technologies',
+    role: 'Trainee SW Engineer — Embedded Software',
+    place: 'Bengaluru, Karnataka, India',
+    period: 'June 2022 – July 2023',
+    points: [
+      'Trainee software engineer in embedded software, building the foundation in automotive systems and testing.',
     ],
   },
 ];
@@ -83,89 +98,75 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'policyguard-ai',
-    title: 'PolicyGuard AI',
+    id: 'learn-python-with-athar',
+    title: 'Learn Python with AThar',
     year: '2026',
-    genre: 'AI • NLP • LLM',
-    logline: 'An AI-powered policy analysis platform across web, browser extension, mobile and desktop applications.',
-    stack: ['Python', 'NLP', 'LLM', 'REST API'],
+    genre: 'Python • Learning in Public',
+    logline: 'A public Python learning journey — module-wise practice code from basics to OOP and beyond.',
+    stack: ['Python'],
     build: [
-      'Built an AI-powered policy analysis platform across web, browser extension, mobile, and desktop applications, processing 500+ policy documents with 92% accuracy and reducing manual review time by 60% across 8 policy categories.',
-      'Engineered LLM-based Q&A, key-information extraction, and REST API integration for 10+ document types, enabling real-time policy insights and reducing decision turnaround time by 45%.',
+      'Module-wise practice code covering Python basics, strings, lists, tuples, sets, dictionaries, loops, functions, OOP, file handling and more.',
+      'Every doubt becomes interview-ready notes, so the same mistake never happens twice.',
     ],
     features: [
-      'LLM-based Q&A over policy documents',
-      'Key-information extraction',
-      'REST API integration for 10+ document types',
-      'Web, browser extension, mobile & desktop apps',
-      'Real-time policy insights',
+      'Module-wise practice code',
+      'Basics to OOP, step by step',
+      'Doubt-driven notes',
+      'Interview preparation',
     ],
     metrics: [
-      { value: '500+', label: 'policy documents processed' },
-      { value: '92%', label: 'accuracy' },
-      { value: '60%', label: 'less manual review time' },
-      { value: '45%', label: 'faster decision turnaround' },
-      { value: '8', label: 'policy categories' },
+      { value: '25+', label: 'topic modules' },
+      { value: 'Daily', label: 'practice habit' },
     ],
-    // The resume links to https://github.com/Sushmitadasari/PolicyGuard-AI, which is not public yet (404).
-    // Add `github: 'https://github.com/Sushmitadasari/PolicyGuard-AI',` back once the repo is public.
-    palette: { from: '#2a0610', via: '#7a0f24', to: '#0b0710', accent: '#ff3d5a' },
-    motif: 'shield',
-  },
-  {
-    id: 'payment-gateway',
-    title: 'Payment Gateway System',
-    year: '2026',
-    genre: 'Full-Stack • Fintech • Microservices',
-    logline: 'A full-stack UPI & card payment gateway built around a strict payment state machine.',
-    stack: ['Node.js', 'Express', 'PostgreSQL', 'React', 'Docker'],
-    build: [
-      'Built full-stack UPI & card payment gateway processing 1,000+ transactions at 99.8% uptime with a strict payment state machine (processing → success/failed).',
-      'Dockerized microservice architecture cut deployment setup by 70%; backend optimizations reduced API response time by 40% and tripled throughput under load.',
-    ],
-    features: [
-      'UPI & card payments',
-      'Strict payment state machine (processing → success / failed)',
-      'Dockerized microservice architecture',
-      'Backend optimizations for load',
-    ],
-    metrics: [
-      { value: '1,000+', label: 'transactions processed' },
-      { value: '99.8%', label: 'uptime' },
-      { value: '70%', label: 'less deployment setup' },
-      { value: '40%', label: 'faster API response' },
-      { value: '3×', label: 'throughput under load' },
-    ],
-    github: 'https://github.com/Sushmitadasari/Payment-gateway-system-Project',
     palette: { from: '#1a0d02', via: '#8a4a07', to: '#0a0806', accent: '#ffb547' },
     motif: 'flow',
   },
   {
-    id: 'multi-tenant-saas',
-    title: 'Multi-Tenant SaaS Platform',
+    id: 'python-simplified',
+    title: 'Python Simplified',
     year: '2026',
-    genre: 'SaaS • Security • DevOps',
-    logline: 'Shared-database multi-tenancy with strict tenant isolation and 4-level JWT/RBAC.',
-    stack: ['Node.js', 'React', 'PostgreSQL', 'Docker Compose'],
+    genre: 'Python • Notes • Hinglish',
+    logline: 'Interview-ready Python doubt notes in simple Hinglish — comparison tables, code examples and interview traps.',
+    stack: ['Python', 'Markdown'],
     build: [
-      'Architected shared-database multi-tenancy for 50+ concurrent tenants with strict tenant_id isolation and 4-level JWT/RBAC, achieving zero unauthorized-access incidents across 200+ users.',
-      'Implemented Docker Compose one-command deployment, reducing environment setup time from 45 minutes to under 2 minutes.',
+      'Har Python doubt ka simple, interview-ready jawab: easy Hinglish notes, comparison tables, code examples aur interview traps.',
+      'Topics so far include List/Tuple/Set, Python methods and shallow vs deep copy.',
     ],
     features: [
-      'Shared-database multi-tenancy',
-      'Strict tenant_id isolation',
-      '4-level JWT / RBAC',
-      'One-command Docker Compose deployment',
+      'Hinglish explanations',
+      'Comparison tables',
+      'Code examples',
+      'Interview traps',
     ],
     metrics: [
-      { value: '50+', label: 'concurrent tenants' },
-      { value: '200+', label: 'users' },
-      { value: '0', label: 'unauthorized-access incidents' },
-      { value: '45m → <2m', label: 'environment setup time' },
+      { value: '3', label: 'note topics published' },
+      { value: 'Hinglish', label: 'simple language' },
     ],
-    github: 'https://github.com/Sushmitadasari/Multi-Tenant-SaaS-Platform',
+    github: 'https://github.com/beingatharali/python-simplified',
     palette: { from: '#04121f', via: '#0f4c6e', to: '#05080d', accent: '#4cc9ff' },
     motif: 'tenants',
+  },
+  {
+    id: 'python-automation',
+    title: 'Python Automation',
+    year: '2026',
+    genre: 'Python • Automation',
+    logline: 'Automation practice with Python — small scripts that remove repetitive work.',
+    stack: ['Python', 'Automation'],
+    build: [
+      'Hands-on automation practice, connecting day-to-day testing work with Python scripting.',
+      'Part of a wider interest in AI tools and automation to improve testing productivity.',
+    ],
+    features: [
+      'Automation scripts',
+      'Testing productivity',
+      'AI-assisted workflows',
+    ],
+    metrics: [
+      { value: 'Ongoing', label: 'practice project' },
+    ],
+    palette: { from: '#2a0610', via: '#7a0f24', to: '#0b0710', accent: '#ff3d5a' },
+    motif: 'shield',
   },
 ];
 
@@ -180,135 +181,106 @@ export type Achievement = {
 
 export const achievements: Achievement[] = [
   {
-    id: 'algouniversity',
-    title: 'Tech Fellow',
-    org: 'AlgoUniversity',
-    detail: 'Selected through competitive national selection — advanced DSA, algorithm optimization, and competitive coding.',
-    laurel: 'National Selection',
+    id: 'audi-hmi',
+    title: 'Audi HMI Validation',
+    org: 'Embitel Technologies',
+    detail: 'Software Engineer validating Audi HMI and cluster systems with CANoe/CAPL simulation and ASPICE-aligned processes.',
+    laurel: 'Current Role',
   },
   {
-    id: 'flipkart-grid',
-    title: 'Semi-Finalist',
-    org: 'Flipkart GRiD 7.0',
-    detail: 'Competed among top national engineering talent.',
-    laurel: 'Semi-Finalist',
-    link: 'https://drive.google.com/file/d/16pXA2hssyJqlYMr27wfi6U4bjKDLvh9f/view?usp=drive_link',
+    id: 'embedded-testing',
+    title: 'Embedded Software Testing',
+    org: 'Automotive Domain',
+    detail: 'System testing, black box testing, log analysis and defect validation across automotive ECUs and HMI systems since 2022.',
+    laurel: 'Since 2022',
   },
   {
-    id: 'branch-topper',
-    title: 'AIML Branch Topper',
-    org: 'B.Tech AI & ML',
-    detail: '9.24 SGPA for the semester.',
-    laurel: 'Branch Topper',
+    id: 'python-public',
+    title: 'Learning Python in Public',
+    org: 'GitHub',
+    detail: 'Documenting the Python journey openly — module-wise practice code and interview-ready Hinglish notes.',
+    laurel: 'Open Learning',
+    link: 'https://github.com/beingatharali/python-simplified',
   },
   {
-    id: 'competitive-coding',
-    title: '850+ Problems Solved',
-    org: 'LeetCode • GFG • CodeChef',
-    detail: 'LeetCode: 350+ DSA problems (peak rating 1442). GFG: 300+ problems (rating 1436). CodeChef: 200+ problems.',
-    laurel: 'Competitive Coding',
-  },
-  {
-    id: 'hackerrank',
-    title: '5-Star Badges',
-    org: 'HackerRank',
-    detail: '5-star badges in C, Python, Java, and SQL.',
-    laurel: 'Four Languages',
+    id: 'ai-automation',
+    title: 'AI & Automation Enthusiast',
+    org: 'Quality Engineering',
+    detail: 'Exploring AI tools, prompt engineering and automation to improve testing productivity.',
+    laurel: 'AI & Automation',
   },
 ];
 
 export type Certification = { issuer: string; name: string; link: string };
 
-export const certifications: Certification[] = [
-  { issuer: 'NPTEL', name: 'Database Management System', link: 'https://drive.google.com/file/d/1MqkJHchXeaGD4S8mzPmEGxEYddAsxAjN/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Fundamentals of Artificial Intelligence', link: 'https://drive.google.com/file/d/1GqyUQ-lrE-bHaN457t6fIdssgGG4HMXf/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Deep Learning', link: 'https://drive.google.com/file/d/1PWSRP5SQDPzkoTCF3A24eIJoSpTwgsff/view?usp=sharing' },
-  { issuer: 'AWS', name: 'AWS Certified AI Practitioner', link: 'https://drive.google.com/file/d/1h8e5p0a9T6f5gBaOP2ROfwWHZfkkspGn/view?usp=drive_link' },
-  { issuer: 'AWS', name: 'AWS Academy Graduate – Cloud Foundations', link: 'https://www.credly.com/badges/2d4810f9-3dbe-444d-99b9-61312ea5e7df/public_url' },
-  { issuer: 'MongoDB', name: 'MongoDB Certified Associate Developer', link: 'https://www.credly.com/badges/fd3362bd-743a-4c4d-a68e-b1fdc5d46811/public_url' },
-  { issuer: 'GitHub', name: 'GitHub Foundations', link: 'https://drive.google.com/file/d/1o0fkCAMRWTg1oMwxlqu6t6wnOpBv66Vq/view?usp=sharing' },
-  { issuer: 'Pearson', name: 'IT Specialist – HTML and CSS', link: 'https://www.credly.com/badges/e4a55298-e396-41d8-a032-283aafe9fab7/public_url' },
-  { issuer: 'Oracle', name: 'Java Certified Foundations Associate', link: 'https://drive.google.com/file/d/1g-yyceHtLg_k2RWiOIJqH0MMcGlaH90P/view?usp=sharing' },
-  { issuer: 'Oracle', name: 'Oracle Certified Foundations Associate – Database', link: 'https://drive.google.com/file/d/10-DzabbcH2vHrI6bAohoT8czKRZMa2kV/view?usp=drive_link' },
-  { issuer: 'Cisco', name: 'HTML Essentials', link: 'https://www.credly.com/badges/eb27ca95-3b2a-4948-bef9-0385d1d49055/public_url' },
-  { issuer: 'Cisco', name: 'CSS Essentials', link: 'https://www.credly.com/badges/3b37497f-6a61-4889-af3c-ed337a460a0b/public_url' },
-  { issuer: 'Cisco', name: 'JavaScript Essentials 1', link: 'https://www.credly.com/badges/9cdd4d55-6ecc-463f-b254-811ccdd0539c/public_url' },
-  { issuer: 'Cisco', name: 'JavaScript Essentials 2', link: 'https://www.credly.com/badges/0e1b036e-4318-4c8e-b750-2aca77314442/public_url' },
-  { issuer: 'Cisco', name: 'Python Essentials 1', link: 'https://www.credly.com/badges/0e21e3eb-d8ef-4770-95d7-dcbd6f8696b1/public_url' },
-  { issuer: 'Udemy', name: 'Microsoft Azure Hands-On Training (AZ-900, AZ-104, AZ-305)', link: 'https://drive.google.com/file/d/1KrXClhY0nJ3Acxs7DioNf4Q1rpaMvgPT/view?usp=sharing' },
-];
+/** No certifications listed on LinkedIn yet — add them here as they are earned. */
+export const certifications: Certification[] = [];
 
 export type Skill = { name: string; mono: string; note?: string };
 export type SkillCategory = { id: string; title: string; subtitle: string; skills: Skill[] };
 
 export const skillCategories: SkillCategory[] = [
   {
+    id: 'hmi-validation',
+    title: 'HMI Validation',
+    subtitle: 'Audi HMI & cluster systems',
+    skills: [
+      { name: 'CANoe', mono: 'Cn', note: 'Primary' },
+      { name: 'CAPL', mono: 'Cp' },
+      { name: 'HMI Panels', mono: 'Hm' },
+      { name: 'Cluster Analysis', mono: 'Cl' },
+    ],
+  },
+  {
+    id: 'diagnostics',
+    title: 'Diagnostics & Traces',
+    subtitle: 'Logs, traces & defect analysis',
+    skills: [
+      { name: 'ODIS', mono: 'Od' },
+      { name: 'EsoTrace', mono: 'Et' },
+      { name: 'Simui', mono: 'Si' },
+      { name: 'Logging Traces', mono: 'Lt' },
+    ],
+  },
+  {
+    id: 'testing',
+    title: 'Testing & Quality',
+    subtitle: 'ASPICE-aligned quality engineering',
+    skills: [
+      { name: 'ASPICE', mono: 'As' },
+      { name: 'System Testing', mono: 'St' },
+      { name: 'Black Box Testing', mono: 'Bb' },
+      { name: 'Test Execution', mono: 'Te' },
+      { name: 'Test Requirements', mono: 'Tr' },
+    ],
+  },
+  {
+    id: 'tools',
+    title: 'Tools',
+    subtitle: 'Static analysis & APIs',
+    skills: [
+      { name: 'Postman API', mono: 'Pm' },
+      { name: 'Tessy', mono: 'Ts' },
+      { name: 'Polyspace', mono: 'Ps' },
+      { name: 'Git / GitHub', mono: 'Gt' },
+    ],
+  },
+  {
     id: 'languages',
     title: 'Languages',
-    subtitle: 'Java is the primary language',
+    subtitle: 'Embedded roots, Python growth',
     skills: [
-      { name: 'Java', mono: 'Jv', note: 'Primary' },
-      { name: 'Python', mono: 'Py' },
       { name: 'C', mono: 'C' },
-      { name: 'C++', mono: 'C+' },
+      { name: 'Python', mono: 'Py', note: 'Learning in public' },
     ],
   },
   {
-    id: 'frontend',
-    title: 'Frontend',
-    subtitle: 'Interfaces & the web platform',
+    id: 'domain',
+    title: 'Domain',
+    subtitle: 'Automotive embedded systems',
     skills: [
-      { name: 'React', mono: 'Re' },
-      { name: 'HTML', mono: 'Ht' },
-      { name: 'CSS', mono: 'Cs' },
-      { name: 'JavaScript', mono: 'Js' },
-    ],
-  },
-  {
-    id: 'backend',
-    title: 'Backend',
-    subtitle: 'Server-side logic',
-    skills: [
-      { name: 'Node.js', mono: 'No' },
-      { name: 'Express.js', mono: 'Ex' },
-    ],
-  },
-  {
-    id: 'infra',
-    title: 'Infra & Tools',
-    subtitle: 'Shipping & architecture',
-    skills: [
-      { name: 'Docker', mono: 'Dk' },
-      { name: 'Docker Compose', mono: 'Dc' },
-      { name: 'REST APIs', mono: 'Ap' },
-      { name: 'Microservices', mono: 'Ms' },
-      { name: 'JWT Auth', mono: 'Jw' },
-      { name: 'Git / GitHub', mono: 'Gt' },
-      { name: 'Postman', mono: 'Pm' },
-    ],
-  },
-  {
-    id: 'databases',
-    title: 'Databases',
-    subtitle: 'Indexing • Normalization',
-    skills: [
-      { name: 'PostgreSQL', mono: 'Pg' },
-      { name: 'MongoDB', mono: 'Mg' },
-      { name: 'MySQL', mono: 'My' },
-    ],
-  },
-  {
-    id: 'fundamentals',
-    title: 'CS Fundamentals',
-    subtitle: 'The foundations',
-    skills: [
-      { name: 'DSA', mono: 'Ds' },
-      { name: 'OS', mono: 'Os' },
-      { name: 'CN', mono: 'Cn' },
-      { name: 'DBMS', mono: 'Db' },
-      { name: 'OOPs', mono: 'Oo' },
-      { name: 'Collections', mono: 'Co' },
-      { name: 'Multithreading', mono: 'Mt' },
+      { name: 'Automotive', mono: 'Au' },
+      { name: 'Problem Solving', mono: 'Pr' },
     ],
   },
   {
@@ -316,39 +288,30 @@ export const skillCategories: SkillCategory[] = [
     title: 'Interests',
     subtitle: 'Coming soon to the series',
     skills: [
-      { name: 'System Design', mono: 'Sd' },
-      { name: 'Cloud Computing (AWS)', mono: 'Aw' },
-      { name: 'Machine Learning', mono: 'Ml' },
+      { name: 'AI & Automation', mono: 'Ai' },
+      { name: 'Quality Engineering', mono: 'Qe' },
     ],
   },
 ];
 
 /**
  * Factual cross-references shown when a skill card is hovered/tapped:
- * where the skill appears in the projects, certifications or achievements on the resume.
+ * where the skill appears in the experience or projects above.
  */
 export const skillEvidence: Record<string, string[]> = {
-  Java: ['Oracle Java Certified Foundations Associate', 'HackerRank 5-star'],
-  Python: ['PolicyGuard AI', 'Cisco Python Essentials 1', 'HackerRank 5-star'],
-  C: ['HackerRank 5-star'],
-  React: ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
-  HTML: ['Pearson IT Specialist – HTML and CSS', 'Cisco HTML Essentials'],
-  CSS: ['Pearson IT Specialist – HTML and CSS', 'Cisco CSS Essentials'],
-  JavaScript: ['Cisco JavaScript Essentials 1 & 2'],
-  'Node.js': ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
-  'Express.js': ['Payment Gateway System'],
-  Docker: ['Payment Gateway System'],
-  'Docker Compose': ['Multi-Tenant SaaS Platform'],
-  'REST APIs': ['PolicyGuard AI'],
-  Microservices: ['Payment Gateway System'],
-  'JWT Auth': ['Multi-Tenant SaaS Platform'],
-  'Git / GitHub': ['GitHub Foundations'],
-  PostgreSQL: ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
-  MongoDB: ['MongoDB Certified Associate Developer'],
-  DBMS: ['NPTEL Database Management System', 'Oracle Database Foundations'],
-  DSA: ['AlgoUniversity Tech Fellow', '850+ problems solved'],
-  'Cloud Computing (AWS)': ['AWS Certified AI Practitioner', 'AWS Academy Cloud Foundations'],
-  'Machine Learning': ['B.Tech AI & ML', 'NPTEL Deep Learning'],
+  CANoe: ['Audi HMI validation at Embitel Technologies'],
+  CAPL: ['CANoe simulation for Audi HMI/cluster'],
+  'HMI Panels': ['Audi HMI validation at Embitel Technologies'],
+  'Cluster Analysis': ['Audi cluster systems at Embitel Technologies'],
+  ODIS: ['Offboard diagnostics in HMI validation'],
+  EsoTrace: ['Trace and log analysis at Embitel Technologies'],
+  Simui: ['Simulation work at Embitel Technologies'],
+  ASPICE: ['ASPICE-aligned test processes'],
+  'System Testing': ['Embedded software testing since 2022'],
+  'Black Box Testing': ['APAGCoSyst Electronic Control Systems'],
+  Python: ['Learn Python with AThar', 'Python Simplified notes', 'Python Automation'],
+  C: ['Embedded software background'],
+  'Git / GitHub': ['github.com/beingatharali'],
 };
 
 export type Episode = {
@@ -378,112 +341,72 @@ export const seasons: Season[] = [
   {
     number: 1,
     title: 'The Beginning',
-    period: '2021 – 2023',
-    synopsis: 'Intermediate years at Sri Chaitanya Junior College, Kakinada — Mathematics, Physics and Chemistry.',
+    period: '2012 – 2016',
+    synopsis: 'Bachelor of Engineering in Mechanical Engineering at Visvesvaraya Technological University.',
     episodes: [
       {
         code: 'S01 E01',
-        title: 'The Foundation',
-        description: 'BIEAP, MPC at Sri Chaitanya Junior College, Kakinada — finishing with a score of 925/1000.',
-        tags: ['MPC', 'BIEAP'],
-        runtime: 'Jun 2021 – May 2023',
+        title: 'The Engineer',
+        description: 'B.E. in Mechanical Engineering from Visvesvaraya Technological University — the engineering foundation.',
+        tags: ['B.E.', 'Mechanical', 'VTU'],
+        runtime: '2012 – 2016',
         palette: amber,
       },
     ],
   },
   {
     number: 2,
-    title: 'Enter: AI & ML',
-    period: '2023 – Present',
-    synopsis: 'B.Tech in Artificial Intelligence and Machine Learning at Aditya Engineering College, Surampalem.',
+    title: 'Enter: Embedded Software',
+    period: '2022 – 2023',
+    synopsis: 'Trainee SW Engineer in embedded software at Embitel Technologies, Bengaluru.',
     episodes: [
       {
         code: 'S02 E01',
-        title: 'The Engineer',
-        description: 'Bachelor of Technology in Artificial Intelligence and Machine Learning — CGPA 9.10.',
-        tags: ['B.Tech', 'AI & ML', 'CGPA 9.10'],
-        runtime: 'Oct 2023 – Present',
+        title: 'The Trainee',
+        description: 'Started in embedded software as a Trainee SW Engineer — automotive systems, testing basics and quality processes.',
+        tags: ['Embedded Software', 'Automotive'],
+        runtime: 'Jun 2022 – Jul 2023',
         palette: violet,
-      },
-      {
-        code: 'S02 E02',
-        title: 'The Topper',
-        description: 'AIML Branch Topper with a 9.24 SGPA for the semester.',
-        tags: ['9.24 SGPA', 'Branch Topper'],
-        runtime: 'One semester',
-        palette: crimson,
-      },
-      {
-        code: 'S02 E03',
-        title: 'The Problem Solver',
-        description: 'LeetCode 350+ (peak 1442), GFG 300+ (1436), CodeChef 200+ and HackerRank 5-star badges in C, Python, Java and SQL.',
-        tags: ['DSA', 'LeetCode', 'GFG', 'CodeChef', 'HackerRank'],
-        runtime: '850+ problems',
-        palette: jade,
       },
     ],
   },
   {
     number: 3,
-    title: 'Learning to Build',
-    period: '2025 – 2026',
-    synopsis: 'One year of intensive Full-Stack Development training as a Trainee at Technical Hub Pvt Ltd.',
+    title: 'Testing Real Systems',
+    period: '2023 – 2025',
+    synopsis: 'Associate Software Engineer at APAGCoSyst Electronic Control Systems, Bengaluru.',
     episodes: [
       {
         code: 'S03 E01',
-        title: 'The Trainee',
-        description: 'Intensive Full-Stack Development training covering frontend, backend, database integration and deployment workflows.',
-        tags: ['FSD', 'Frontend', 'Backend', 'Databases'],
-        runtime: 'May 2025 – Jun 2026',
+        title: 'The Tester',
+        description: 'Embedded software testing for automotive electronic control systems — system testing, black box testing and defect validation.',
+        tags: ['System Testing', 'Black Box Testing', 'ECU'],
+        runtime: 'Jul 2023 – Sep 2025',
         palette: ocean,
-      },
-      {
-        code: 'S03 E02',
-        title: 'The Developer',
-        description: 'Developed responsive web applications — user interfaces, server-side logic and database connectivity.',
-        tags: ['React', 'Node.js', 'Express.js'],
-        runtime: 'Technical Hub',
-        palette: violet,
-      },
-      {
-        code: 'S03 E03',
-        title: 'The Deployer',
-        description: 'Deployed and managed web applications with version control, debugging and end-to-end development practices.',
-        tags: ['Git / GitHub', 'Deployment'],
-        runtime: 'Technical Hub',
-        palette: jade,
       },
     ],
   },
   {
     number: 4,
-    title: 'Building Real Products',
-    period: '2026',
-    synopsis: 'Three Originals — an AI platform, a payment gateway and a multi-tenant SaaS — plus national-level recognition.',
+    title: 'The Audi HMI Chapter',
+    period: '2025 – Present',
+    synopsis: 'Software Engineer for AUDI_HMI at Embitel Technologies — HMI validation for Audi systems.',
     episodes: [
       {
         code: 'S04 E01',
-        title: 'The AI Builder',
-        description: 'PolicyGuard AI — LLM-based Q&A and key-information extraction across 500+ policy documents at 92% accuracy.',
-        tags: ['Python', 'NLP', 'LLM'],
-        runtime: '2026',
+        title: 'The Validator',
+        description: 'Validating Audi HMI and cluster systems — CANoe/CAPL simulation, ODIS, EsoTrace/Simui log analysis and ASPICE-aligned processes.',
+        tags: ['Audi HMI', 'CANoe', 'CAPL', 'ASPICE'],
+        runtime: 'Sep 2025 – Present',
         palette: crimson,
       },
       {
         code: 'S04 E02',
-        title: 'The Architect',
-        description: 'Payment Gateway System and Multi-Tenant SaaS Platform — state machines, microservices, tenant isolation and RBAC.',
-        tags: ['Node.js', 'PostgreSQL', 'Docker'],
-        runtime: '2026',
-        palette: amber,
-      },
-      {
-        code: 'S04 E03',
-        title: 'The Fellow',
-        description: 'Selected as a Tech Fellow at AlgoUniversity and reached the Semi-Finals of Flipkart GRiD 7.0.',
-        tags: ['AlgoUniversity', 'Flipkart GRiD 7.0'],
-        runtime: 'National stage',
-        palette: ocean,
+        title: 'The Python Arc',
+        description: 'Learning Python in public — module-wise practice code and interview-ready Hinglish notes on GitHub.',
+        tags: ['Python', 'GitHub', 'Automation'],
+        runtime: 'Now streaming',
+        palette: jade,
       },
     ],
   },
@@ -491,13 +414,13 @@ export const seasons: Season[] = [
     number: 5,
     title: "What's Next",
     period: 'Now streaming',
-    synopsis: 'The interests on the resume point to the next arc of the story.',
+    synopsis: 'AI tools and automation to make testing faster and smarter.',
     episodes: [
       {
         code: 'S05 E01',
         title: 'The Next Chapter',
-        description: 'Exploring System Design, Cloud Computing (AWS) and Machine Learning.',
-        tags: ['System Design', 'AWS', 'Machine Learning'],
+        description: 'Exploring AI & automation for testing productivity, and growing as a Python developer alongside quality engineering.',
+        tags: ['AI & Automation', 'Python', 'Quality Engineering'],
         runtime: 'In production',
         palette: violet,
       },
@@ -508,16 +431,16 @@ export const seasons: Season[] = [
 export type TopPick = { label: string; title: string; detail: string; palette: Palette };
 
 export const topPicks: TopPick[] = [
-  { label: 'Primary language', title: 'Java', detail: 'Listed as primary on the resume • Oracle certified', palette: amber },
-  { label: 'The AI Original', title: 'PolicyGuard AI', detail: '500+ documents • 92% accuracy', palette: crimson },
-  { label: 'Biggest stage', title: 'Flipkart GRiD 7.0', detail: 'Semi-Finalist', palette: ocean },
-  { label: 'National selection', title: 'AlgoUniversity', detail: 'Tech Fellow', palette: violet },
-  { label: 'Academic high', title: 'Branch Topper', detail: '9.24 SGPA in AI & ML', palette: jade },
-  { label: 'Cloud credential', title: 'AWS AI Practitioner', detail: 'AWS Certified', palette: amber },
-  { label: 'Problems solved', title: '850+', detail: 'LeetCode 350+ • GFG 300+ • CodeChef 200+', palette: crimson },
-  { label: 'The training arc', title: '1 Year of FSD', detail: 'Technical Hub Pvt Ltd', palette: ocean },
-  { label: 'Database credential', title: 'MongoDB', detail: 'Certified Associate Developer', palette: jade },
-  { label: 'Current focus', title: 'System Design', detail: 'with Cloud (AWS) & Machine Learning', palette: violet },
+  { label: 'Current role', title: 'Software Engineer', detail: 'Embitel Technologies • Audi HMI', palette: crimson },
+  { label: 'Primary tool', title: 'CANoe / CAPL', detail: 'HMI simulation & validation', palette: amber },
+  { label: 'Domain', title: 'Automotive HMI', detail: 'Cluster systems • ASPICE', palette: ocean },
+  { label: 'Diagnostics', title: 'ODIS', detail: 'Offboard diagnostic information system', palette: violet },
+  { label: 'Trace analysis', title: 'EsoTrace / Simui', detail: 'Log analysis & defect validation', palette: jade },
+  { label: 'Experience', title: 'Since 2022', detail: 'Embedded software testing', palette: amber },
+  { label: 'Learning in public', title: 'Python', detail: 'Module-wise practice on GitHub', palette: crimson },
+  { label: 'Notes series', title: 'Python Simplified', detail: 'Hinglish interview-ready notes', palette: ocean },
+  { label: 'Education', title: 'B.E. Mechanical', detail: 'Visvesvaraya Technological University', palette: jade },
+  { label: 'Current focus', title: 'AI & Automation', detail: 'Testing productivity', palette: violet },
 ];
 
 /** Slides for the "▶ Play Intro" cinematic sequence. */
@@ -525,45 +448,40 @@ export type IntroSlide = { kicker: string; title: string; lines: string[]; chips
 
 export const introSlides: IntroSlide[] = [
   {
-    kicker: 'Education',
-    title: 'B.Tech · AI & ML',
-    lines: ['Aditya Engineering College, Surampalem', 'October 2023 – Present'],
-    chips: ['CGPA 9.10'],
+    kicker: 'Now',
+    title: 'Software Engineer',
+    lines: ['Embitel Technologies, Bengaluru', 'Audi HMI validation · September 2025 – Present'],
+    chips: ['CANoe', 'CAPL', 'ASPICE'],
   },
   {
     kicker: 'Skills',
-    title: 'Java first.',
-    lines: ['Python, C, C++ · React, Node.js, Express.js', 'PostgreSQL, MongoDB, MySQL · Docker, REST, JWT'],
-    chips: ['Java', 'Python', 'React', 'Node.js', 'Docker', 'PostgreSQL'],
+    title: 'HMI first.',
+    lines: ['CANoe, CAPL, ODIS · EsoTrace, Simui', 'System testing, black box testing · C, Python'],
+    chips: ['CANoe', 'CAPL', 'ODIS', 'ASPICE', 'Python', 'C'],
   },
   {
-    kicker: 'Training',
-    title: 'The Training Arc',
-    lines: ['One year of intensive Full‑Stack Development training', 'Trainee · Technical Hub Pvt Ltd · May 2025 – June 2026', 'Frontend · Backend · Databases · Deployment'],
+    kicker: 'Journey',
+    title: 'The Embedded Arc',
+    lines: ['Trainee SW Engineer · Embitel · 2022 – 2023', 'Associate Software Engineer · APAGCoSyst · 2023 – 2025', 'Software Engineer · Embitel · 2025 – Present'],
   },
   {
     kicker: 'Projects',
     title: 'Three Originals',
-    lines: ['PolicyGuard AI — 500+ documents, 92% accuracy', 'Payment Gateway — 1,000+ transactions, 99.8% uptime', 'Multi-Tenant SaaS — 50+ tenants, zero unauthorized access'],
+    lines: ['Learn Python with AThar — module-wise practice', 'Python Simplified — Hinglish interview notes', 'Python Automation — scripts that save time'],
   },
   {
-    kicker: 'Achievements',
-    title: 'Top Moments',
-    lines: ['Tech Fellow — AlgoUniversity', 'Semi-Finalist — Flipkart GRiD 7.0', 'AIML Branch Topper — 9.24 SGPA'],
-  },
-  {
-    kicker: 'Certified',
-    title: '16 Certifications',
-    lines: ['AWS · MongoDB · Oracle · GitHub · Pearson', 'NPTEL · Cisco · Udemy'],
+    kicker: 'Education',
+    title: 'B.E. Mechanical',
+    lines: ['Visvesvaraya Technological University', '2012 – 2016'],
   },
   {
     kicker: 'Current mission',
     title: 'Now exploring',
-    lines: ['System Design · Cloud Computing (AWS) · Machine Learning'],
+    lines: ['AI & Automation · Python · Quality Engineering'],
   },
 ];
 
-export type ProfileId = 'sushmita' | 'recruiter' | 'developer' | 'creative';
+export type ProfileId = 'athar' | 'recruiter' | 'developer' | 'creative';
 export type SectionId = 'about' | 'journey' | 'originals' | 'picks' | 'skills' | 'moments' | 'story';
 
 export const viewerProfiles: {
@@ -574,8 +492,8 @@ export const viewerProfiles: {
   order: SectionId[];
 }[] = [
   {
-    id: 'sushmita',
-    name: 'Sushmita',
+    id: 'athar',
+    name: 'AThar',
     blurb: 'The full series, in order',
     color: '#e5132b',
     order: ['about', 'journey', 'originals', 'picks', 'skills', 'moments', 'story'],
@@ -583,7 +501,7 @@ export const viewerProfiles: {
   {
     id: 'recruiter',
     name: 'Recruiter',
-    blurb: 'Resume, achievements & skills first',
+    blurb: 'Resume, experience & skills first',
     color: '#4cc9ff',
     order: ['story', 'moments', 'skills', 'originals', 'about', 'journey', 'picks'],
   },
@@ -604,11 +522,11 @@ export const viewerProfiles: {
 ];
 
 export const sectionMeta: Record<SectionId, { nav: string; card: string; meta: string; palette: Palette }> = {
-  about: { nav: 'About', card: 'About Me', meta: 'The Pilot • Education & training', palette: violet },
+  about: { nav: 'About', card: 'About Me', meta: 'The Pilot • Role & education', palette: violet },
   journey: { nav: 'Journey', card: 'My Journey', meta: `${seasons.length} Seasons • ${seasons.reduce((n, s) => n + s.episodes.length, 0)} Episodes`, palette: amber },
-  originals: { nav: 'Originals', card: 'My Projects', meta: `${projects.length} Originals • 2026`, palette: crimson },
-  picks: { nav: 'Top Picks', card: 'Top Picks', meta: 'Top 10 from the resume', palette: jade },
+  originals: { nav: 'Originals', card: 'My Projects', meta: `${projects.length} Originals • Python`, palette: crimson },
+  picks: { nav: 'Top Picks', card: 'Top Picks', meta: 'Top 10 highlights', palette: jade },
   skills: { nav: 'Skills', card: 'My Skills', meta: `${skillCategories.length} Categories`, palette: ocean },
-  moments: { nav: 'Moments', card: 'My Achievements', meta: `${achievements.length} Moments • ${certifications.length} Certifications`, palette: crimson },
+  moments: { nav: 'Moments', card: 'My Highlights', meta: `${achievements.length} Moments`, palette: crimson },
   story: { nav: 'Resume', card: 'The Full Story', meta: 'Resume • View & download', palette: violet },
 };

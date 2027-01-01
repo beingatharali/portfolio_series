@@ -4,10 +4,10 @@ import { EASE, SectionHeading, Tilt } from './fx';
 
 export default function About() {
   const facts = [
-    { k: 'Now', v: 'B.Tech, AI & ML', s: `${education[0].school} · ${education[0].score}` },
-    { k: 'Training', v: `${experience[0].role}, ${experience[0].company}`, s: experience[0].period },
-    { k: 'Primary language', v: 'Java', s: 'with Python, C, C++' },
-    { k: 'Based in', v: profile.location, s: 'India' },
+    { k: 'Now', v: `${experience[0].role}`, s: experience[0].company },
+    { k: 'Education', v: education[0].degree, s: `${education[0].school} · ${education[0].period}` },
+    { k: 'Primary tools', v: 'CANoe / CAPL', s: 'with ODIS, EsoTrace, Python' },
+    { k: 'Based in', v: profile.location, s: 'Open to Software Engineer roles' },
   ];
 
   return (
