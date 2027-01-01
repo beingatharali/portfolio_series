@@ -11,4 +11,10 @@ for (const w of [420, 720, 1100]) {
   await sharp(raw).resize({ width: w }).webp({ quality: 85 }).toFile(`${OUT}/portrait-${w}.webp`);
 }
 await sharp(raw).jpeg({ quality: 88 }).toFile(`${OUT}/og-image.jpg`);
-console.log('AThar portrait installed');
+for (const [name, widths] of [['portrait-about', [720, 1100]], ['portrait-square', [420, 720]]]) {
+  const data = Buffer.from(readFileSync(`assets-src/${name}.jpg.b64`, 'utf8'), 'base64');
+  for (const w of widths) {
+    await sharp(data).resize({ width: w }).webp({ quality: 85 }).toFile(`${OUT}/${name}-${w}.webp`);
+  }
+}
+console.log('AThar portraits installed');
