@@ -35,3 +35,5 @@ npm run preview
 - Replace `public/assets/portrait-*.webp` with AThar's photo.
 - Add resume PDF to `public/assets/` and set `profile.resumePdf` in `src/data/portfolio.ts`.
 - Add public email in `src/data/portfolio.ts` (`profile.email`).
+
+<!-- deploy trigger -->
