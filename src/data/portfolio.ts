@@ -1,7 +1,6 @@
 /**
  * Central portfolio data for AThar Ali, based on his LinkedIn profile
  * (linkedin.com/in/beingatharali). Every fact on the site comes from this file.
- * Forked from Sushmitadasari/Portfolio_series — original design by Sushmita Dasari.
  */
 
 export type Palette = { from: string; via: string; to: string; accent: string };
