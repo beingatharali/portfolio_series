@@ -2,7 +2,7 @@
 // into public/assets before every build, so all hosts (GitHub Pages,
 // Vercel, local) show his photo instead of the original author's.
 import sharp from 'sharp';
-import { mkdirSync, readFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const OUT = 'public/assets';
 mkdirSync(OUT, { recursive: true });
@@ -17,4 +17,5 @@ for (const [name, widths] of [['portrait-about', [720, 1100]], ['portrait-square
     await sharp(data).resize({ width: w }).webp({ quality: 85 }).toFile(`${OUT}/${name}-${w}.webp`);
   }
 }
-console.log('AThar portraits installed');
+writeFileSync(`${OUT}/Athar_Ali_Resume.pdf`, Buffer.from(readFileSync('assets-src/resume.pdf.b64', 'utf8'), 'base64'));
+console.log('AThar portraits + resume installed');

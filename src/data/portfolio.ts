@@ -25,7 +25,7 @@ export const profile = {
     github: 'https://github.com/beingatharali',
   },
   // TODO: point this at AThar's resume PDF once it is uploaded to public/assets/.
-  resumePdf: '',
+  resumePdf: 'assets/Athar_Ali_Resume.pdf',
   portrait: {
     // TODO: replace public/assets/portrait-*.webp with AThar's photo (binary upload).
     src: 'assets/portrait-720.webp',
