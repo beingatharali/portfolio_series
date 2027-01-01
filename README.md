@@ -37,3 +37,4 @@ npm run preview
 - Add public email in `src/data/portfolio.ts` (`profile.email`).
 
 <!-- deploy trigger -->
+
