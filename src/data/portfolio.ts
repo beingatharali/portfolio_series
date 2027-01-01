@@ -28,8 +28,8 @@ export const profile = {
   resumePdf: '',
   portrait: {
     // TODO: replace public/assets/portrait-*.webp with AThar's photo (binary upload).
-    src: '/assets/portrait-720.webp',
-    srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
+    src: 'assets/portrait-720.webp',
+    srcSet: 'assets/portrait-420.webp 420w, assets/portrait-720.webp 720w, assets/portrait-1100.webp 1100w',
     alt: 'Portrait of AThar Ali',
   },
   interests: ['AI & Automation', 'Python', 'Quality Engineering'],
